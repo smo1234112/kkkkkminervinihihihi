@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02 16:57",
- "market_date": "2026-12-02",
+ "updated": "2026-12-03 21:05",
+ "market_date": "2026-12-03",
  "start_date": "6월 11일",
  "order": [
   "minervini",
@@ -14,7 +14,7 @@
    "mode": "breakout",
    "summary": {
     "open_count": 10,
-    "avg_ret": 1.7,
+    "avg_ret": 4.08,
     "closed_count": 41,
     "win_rate": 12.2,
     "realized": -231.8
@@ -24,90 +24,90 @@
      "ticker": "DIS",
      "entry_date": "2026-11-25",
      "entry": 125.6,
-     "last": 130.29,
-     "ret_pct": 3.74,
-     "days": 5,
+     "last": 129.93,
+     "ret_pct": 3.44,
+     "days": 6,
      "sub": "손절 $115.55"
     },
     {
      "ticker": "WTW",
      "entry_date": "2026-11-25",
      "entry": 352.56,
-     "last": 354.51,
-     "ret_pct": 0.55,
-     "days": 5,
+     "last": 353.24,
+     "ret_pct": 0.19,
+     "days": 6,
      "sub": "손절 $324.36"
     },
     {
      "ticker": "DLTR",
      "entry_date": "2026-11-24",
      "entry": 154.65,
-     "last": 144.4,
-     "ret_pct": -6.62,
-     "days": 6,
+     "last": 148.4,
+     "ret_pct": -4.04,
+     "days": 7,
      "sub": "손절 $142.28"
     },
     {
      "ticker": "A",
      "entry_date": "2026-11-24",
      "entry": 183.52,
-     "last": 185.35,
-     "ret_pct": 1.0,
-     "days": 6,
+     "last": 181.7,
+     "ret_pct": -0.99,
+     "days": 7,
      "sub": "손절 $168.84"
     },
     {
      "ticker": "BDX",
      "entry_date": "2026-11-05",
      "entry": 213.55,
-     "last": 215.43,
-     "ret_pct": 0.88,
-     "days": 19,
+     "last": 215.13,
+     "ret_pct": 0.74,
+     "days": 20,
      "sub": "손절 $196.47"
     },
     {
      "ticker": "CDW",
      "entry_date": "2026-11-04",
      "entry": 168.75,
-     "last": 172.35,
-     "ret_pct": 2.13,
-     "days": 20,
+     "last": 181.21,
+     "ret_pct": 7.38,
+     "days": 21,
      "sub": "손절 $155.25"
     },
     {
      "ticker": "BIIB",
      "entry_date": "2026-10-22",
      "entry": 253.84,
-     "last": 258.03,
-     "ret_pct": 1.65,
-     "days": 29,
+     "last": 308.25,
+     "ret_pct": 21.43,
+     "days": 30,
      "sub": "손절 $233.53"
     },
     {
      "ticker": "TRV",
      "entry_date": "2026-10-16",
      "entry": 389.54,
-     "last": 405.49,
-     "ret_pct": 4.1,
-     "days": 33,
+     "last": 402.26,
+     "ret_pct": 3.27,
+     "days": 34,
      "sub": "손절 $358.38"
     },
     {
      "ticker": "HST",
      "entry_date": "2026-10-16",
      "entry": 23.97,
-     "last": 25.55,
-     "ret_pct": 6.57,
-     "days": 33,
+     "last": 25.66,
+     "ret_pct": 7.03,
+     "days": 34,
      "sub": "손절 $22.05"
     },
     {
      "ticker": "KDP",
      "entry_date": "2026-10-15",
      "entry": 34.18,
-     "last": 35.22,
-     "ret_pct": 3.04,
-     "days": 34,
+     "last": 34.99,
+     "ret_pct": 2.37,
+     "days": 35,
      "sub": "손절 $31.45"
     }
    ],
@@ -403,284 +403,284 @@
    "today_buys": [],
    "watch": [
     {
-     "ticker": "OMC",
-     "last": 92.29,
-     "pivot": 92.29,
-     "gap_pct": 0.01,
-     "vol_ratio": 0.1
+     "ticker": "NDSN",
+     "last": 338.59,
+     "pivot": 338.18,
+     "gap_pct": -0.12,
+     "vol_ratio": 0.8
     },
     {
-     "ticker": "WAT",
-     "last": 482.95,
-     "pivot": 483.33,
-     "gap_pct": 0.08,
-     "vol_ratio": 0.4
-    },
-    {
-     "ticker": "LH",
-     "last": 378.38,
-     "pivot": 378.88,
-     "gap_pct": 0.13,
-     "vol_ratio": 0.3
-    },
-    {
-     "ticker": "EXPD",
-     "last": 206.81,
-     "pivot": 207.08,
-     "gap_pct": 0.13,
-     "vol_ratio": 0.1
-    },
-    {
-     "ticker": "CSX",
-     "last": 52.66,
-     "pivot": 52.76,
-     "gap_pct": 0.18,
-     "vol_ratio": 0.2
-    },
-    {
-     "ticker": "DGX",
-     "last": 268.86,
-     "pivot": 268.37,
-     "gap_pct": -0.18,
-     "vol_ratio": 0.2
-    },
-    {
-     "ticker": "MSI",
-     "last": 552.82,
-     "pivot": 551.72,
-     "gap_pct": -0.2,
-     "vol_ratio": 0.2
-    },
-    {
-     "ticker": "GEN",
-     "last": 31.09,
-     "pivot": 31.17,
-     "gap_pct": 0.26,
-     "vol_ratio": 0.2
+     "ticker": "APD",
+     "last": 323.55,
+     "pivot": 324.0,
+     "gap_pct": 0.14,
+     "vol_ratio": 0.6
     },
     {
      "ticker": "PTC",
-     "last": 196.54,
+     "last": 196.6,
      "pivot": 197.08,
-     "gap_pct": 0.27,
-     "vol_ratio": 0.1
+     "gap_pct": 0.24,
+     "vol_ratio": 0.4
     },
     {
-     "ticker": "CCEP",
-     "last": 118.47,
-     "pivot": 118.8,
-     "gap_pct": 0.27,
-     "vol_ratio": 0.2
+     "ticker": "WAT",
+     "last": 484.28,
+     "pivot": 485.52,
+     "gap_pct": 0.26,
+     "vol_ratio": 0.8
+    },
+    {
+     "ticker": "WELL",
+     "last": 250.51,
+     "pivot": 251.26,
+     "gap_pct": 0.3,
+     "vol_ratio": 0.6
     },
     {
      "ticker": "PG",
-     "last": 173.87,
+     "last": 175.14,
      "pivot": 174.56,
-     "gap_pct": 0.4,
-     "vol_ratio": 0.3
+     "gap_pct": -0.33,
+     "vol_ratio": 0.8
     },
     {
-     "ticker": "DRI",
-     "last": 243.43,
-     "pivot": 244.53,
-     "gap_pct": 0.45,
-     "vol_ratio": 0.2
-    },
-    {
-     "ticker": "LYV",
-     "last": 189.55,
-     "pivot": 190.54,
-     "gap_pct": 0.52,
-     "vol_ratio": 0.3
-    },
-    {
-     "ticker": "NDSN",
-     "last": 336.27,
-     "pivot": 338.18,
-     "gap_pct": 0.57,
-     "vol_ratio": 0.2
-    },
-    {
-     "ticker": "IEX",
-     "last": 240.09,
-     "pivot": 241.75,
-     "gap_pct": 0.69,
-     "vol_ratio": 0.2
-    },
-    {
-     "ticker": "AMGN",
-     "last": 484.76,
-     "pivot": 481.21,
-     "gap_pct": -0.73,
-     "vol_ratio": 0.3
-    },
-    {
-     "ticker": "PYPL",
-     "last": 60.38,
-     "pivot": 60.87,
-     "gap_pct": 0.81,
-     "vol_ratio": 0.3
-    },
-    {
-     "ticker": "REGN",
-     "last": 1007.68,
-     "pivot": 999.49,
-     "gap_pct": -0.81,
+     "ticker": "EXPD",
+     "last": 208.02,
+     "pivot": 208.79,
+     "gap_pct": 0.37,
      "vol_ratio": 0.7
     },
     {
+     "ticker": "TGT",
+     "last": 175.92,
+     "pivot": 176.73,
+     "gap_pct": 0.46,
+     "vol_ratio": 0.6
+    },
+    {
+     "ticker": "CSX",
+     "last": 52.68,
+     "pivot": 52.98,
+     "gap_pct": 0.57,
+     "vol_ratio": 0.7
+    },
+    {
+     "ticker": "DRI",
+     "last": 243.95,
+     "pivot": 245.48,
+     "gap_pct": 0.63,
+     "vol_ratio": 0.6
+    },
+    {
+     "ticker": "UPS",
+     "last": 119.1,
+     "pivot": 118.33,
+     "gap_pct": -0.65,
+     "vol_ratio": 0.7
+    },
+    {
+     "ticker": "AWK",
+     "last": 155.28,
+     "pivot": 154.06,
+     "gap_pct": -0.79,
+     "vol_ratio": 0.6
+    },
+    {
+     "ticker": "MSI",
+     "last": 565.41,
+     "pivot": 560.9,
+     "gap_pct": -0.8,
+     "vol_ratio": 0.6
+    },
+    {
      "ticker": "MAS",
-     "last": 86.92,
+     "last": 87.03,
      "pivot": 87.75,
-     "gap_pct": 0.96,
-     "vol_ratio": 0.2
+     "gap_pct": 0.82,
+     "vol_ratio": 0.6
     },
     {
-     "ticker": "NDAQ",
-     "last": 112.97,
-     "pivot": 111.79,
-     "gap_pct": -1.04,
-     "vol_ratio": 0.2
+     "ticker": "DD",
+     "last": 160.33,
+     "pivot": 158.87,
+     "gap_pct": -0.91,
+     "vol_ratio": 0.6
     },
     {
-     "ticker": "ADP",
-     "last": 316.3,
-     "pivot": 319.92,
-     "gap_pct": 1.14,
-     "vol_ratio": 0.2
+     "ticker": "GEN",
+     "last": 31.32,
+     "pivot": 31.61,
+     "gap_pct": 0.93,
+     "vol_ratio": 0.8
     },
     {
-     "ticker": "MA",
-     "last": 673.88,
-     "pivot": 681.99,
-     "gap_pct": 1.2,
+     "ticker": "VLTO",
+     "last": 119.78,
+     "pivot": 121.04,
+     "gap_pct": 1.05,
+     "vol_ratio": 0.4
+    },
+    {
+     "ticker": "LIN",
+     "last": 528.14,
+     "pivot": 533.94,
+     "gap_pct": 1.1,
+     "vol_ratio": 0.7
+    },
+    {
+     "ticker": "OMC",
+     "last": 92.27,
+     "pivot": 93.29,
+     "gap_pct": 1.11,
      "vol_ratio": 0.3
     },
     {
      "ticker": "EMR",
-     "last": 169.31,
+     "last": 169.48,
      "pivot": 171.39,
-     "gap_pct": 1.23,
-     "vol_ratio": 0.3
+     "gap_pct": 1.13,
+     "vol_ratio": 0.5
     },
     {
-     "ticker": "DD",
-     "last": 156.93,
-     "pivot": 158.87,
-     "gap_pct": 1.24,
+     "ticker": "OKTA",
+     "last": 232.17,
+     "pivot": 235.0,
+     "gap_pct": 1.22,
+     "vol_ratio": 1.4
+    },
+    {
+     "ticker": "REGN",
+     "last": 1001.37,
+     "pivot": 1013.73,
+     "gap_pct": 1.23,
      "vol_ratio": 0.7
     },
     {
      "ticker": "FTV",
-     "last": 67.85,
+     "last": 68.0,
      "pivot": 68.87,
-     "gap_pct": 1.51,
-     "vol_ratio": 0.1
+     "gap_pct": 1.28,
+     "vol_ratio": 0.6
     },
     {
-     "ticker": "CBOE",
-     "last": 372.84,
-     "pivot": 378.83,
-     "gap_pct": 1.61,
-     "vol_ratio": 0.3
-    },
-    {
-     "ticker": "VLTO",
-     "last": 119.1,
-     "pivot": 121.04,
-     "gap_pct": 1.63,
-     "vol_ratio": 0.2
-    },
-    {
-     "ticker": "SPG",
-     "last": 233.32,
-     "pivot": 237.27,
-     "gap_pct": 1.69,
-     "vol_ratio": 0.2
-    },
-    {
-     "ticker": "APD",
-     "last": 318.6,
-     "pivot": 324.0,
-     "gap_pct": 1.69,
-     "vol_ratio": 0.2
-    },
-    {
-     "ticker": "UNP",
-     "last": 304.17,
-     "pivot": 309.86,
-     "gap_pct": 1.87,
-     "vol_ratio": 0.3
-    },
-    {
-     "ticker": "MAR",
-     "last": 424.54,
-     "pivot": 432.56,
-     "gap_pct": 1.89,
-     "vol_ratio": 0.2
+     "ticker": "IEX",
+     "last": 238.86,
+     "pivot": 242.05,
+     "gap_pct": 1.34,
+     "vol_ratio": 0.6
     },
     {
      "ticker": "ALLE",
-     "last": 191.6,
+     "last": 192.75,
      "pivot": 195.42,
-     "gap_pct": 1.99,
-     "vol_ratio": 0.2
+     "gap_pct": 1.39,
+     "vol_ratio": 0.7
     },
     {
-     "ticker": "GRMN",
-     "last": 291.96,
-     "pivot": 297.79,
-     "gap_pct": 2.0,
-     "vol_ratio": 0.1
+     "ticker": "CCEP",
+     "last": 121.0,
+     "pivot": 119.29,
+     "gap_pct": -1.41,
+     "vol_ratio": 0.9
     },
     {
-     "ticker": "CB",
-     "last": 376.66,
-     "pivot": 384.26,
-     "gap_pct": 2.02,
-     "vol_ratio": 0.2
+     "ticker": "ADP",
+     "last": 315.21,
+     "pivot": 319.92,
+     "gap_pct": 1.49,
+     "vol_ratio": 0.6
     },
     {
-     "ticker": "WAB",
-     "last": 301.27,
-     "pivot": 307.63,
-     "gap_pct": 2.11,
-     "vol_ratio": 0.2
-    },
-    {
-     "ticker": "LIN",
-     "last": 522.89,
-     "pivot": 533.94,
-     "gap_pct": 2.11,
-     "vol_ratio": 0.3
-    },
-    {
-     "ticker": "V",
-     "last": 432.13,
-     "pivot": 441.41,
-     "gap_pct": 2.15,
-     "vol_ratio": 0.3
-    },
-    {
-     "ticker": "VRSN",
-     "last": 335.59,
-     "pivot": 327.88,
-     "gap_pct": -2.3,
-     "vol_ratio": 0.2
-    },
-    {
-     "ticker": "MSCI",
-     "last": 663.49,
-     "pivot": 678.9,
-     "gap_pct": 2.32,
+     "ticker": "EXR",
+     "last": 160.63,
+     "pivot": 163.18,
+     "gap_pct": 1.58,
      "vol_ratio": 0.4
     },
     {
-     "ticker": "TRGP",
-     "last": 309.1,
-     "pivot": 316.6,
-     "gap_pct": 2.43,
-     "vol_ratio": 0.2
+     "ticker": "LH",
+     "last": 376.75,
+     "pivot": 382.84,
+     "gap_pct": 1.62,
+     "vol_ratio": 0.6
+    },
+    {
+     "ticker": "CHD",
+     "last": 113.46,
+     "pivot": 115.46,
+     "gap_pct": 1.76,
+     "vol_ratio": 0.7
+    },
+    {
+     "ticker": "AMGN",
+     "last": 477.52,
+     "pivot": 485.99,
+     "gap_pct": 1.77,
+     "vol_ratio": 0.6
+    },
+    {
+     "ticker": "LYV",
+     "last": 189.46,
+     "pivot": 192.93,
+     "gap_pct": 1.83,
+     "vol_ratio": 0.6
+    },
+    {
+     "ticker": "NDAQ",
+     "last": 111.58,
+     "pivot": 113.63,
+     "gap_pct": 1.84,
+     "vol_ratio": 0.9
+    },
+    {
+     "ticker": "WAB",
+     "last": 301.95,
+     "pivot": 307.63,
+     "gap_pct": 1.88,
+     "vol_ratio": 0.6
+    },
+    {
+     "ticker": "MAR",
+     "last": 424.05,
+     "pivot": 432.56,
+     "gap_pct": 2.01,
+     "vol_ratio": 0.6
+    },
+    {
+     "ticker": "BBY",
+     "last": 104.48,
+     "pivot": 106.83,
+     "gap_pct": 2.25,
+     "vol_ratio": 0.6
+    },
+    {
+     "ticker": "MA",
+     "last": 666.77,
+     "pivot": 681.99,
+     "gap_pct": 2.28,
+     "vol_ratio": 0.6
+    },
+    {
+     "ticker": "AJG",
+     "last": 287.76,
+     "pivot": 294.62,
+     "gap_pct": 2.38,
+     "vol_ratio": 0.5
+    },
+    {
+     "ticker": "CBOE",
+     "last": 369.69,
+     "pivot": 378.83,
+     "gap_pct": 2.47,
+     "vol_ratio": 0.5
+    },
+    {
+     "ticker": "DGX",
+     "last": 264.45,
+     "pivot": 271.19,
+     "gap_pct": 2.55,
+     "vol_ratio": 1.2
     }
    ]
   },
@@ -690,7 +690,7 @@
    "mode": "breakout",
    "summary": {
     "open_count": 10,
-    "avg_ret": 20.24,
+    "avg_ret": 18.81,
     "closed_count": 15,
     "win_rate": 6.7,
     "realized": -254.6
@@ -700,91 +700,91 @@
      "ticker": "DIS",
      "entry_date": "2026-11-25",
      "entry": 125.6,
-     "last": 130.29,
-     "ret_pct": 3.74,
-     "days": 5,
-     "sub": "150일선 $105.77"
+     "last": 129.93,
+     "ret_pct": 3.44,
+     "days": 6,
+     "sub": "150일선 $105.95"
     },
     {
      "ticker": "DLTR",
      "entry_date": "2026-11-24",
      "entry": 154.65,
-     "last": 144.4,
-     "ret_pct": -6.62,
-     "days": 6,
-     "sub": "150일선 $120.96"
+     "last": 148.4,
+     "ret_pct": -4.04,
+     "days": 7,
+     "sub": "150일선 $121.32"
     },
     {
      "ticker": "A",
      "entry_date": "2026-11-24",
      "entry": 183.52,
-     "last": 185.35,
-     "ret_pct": 1.0,
-     "days": 6,
-     "sub": "150일선 $148.66"
+     "last": 181.7,
+     "ret_pct": -0.99,
+     "days": 7,
+     "sub": "150일선 $149.09"
     },
     {
      "ticker": "CHD",
      "entry_date": "2026-11-16",
      "entry": 114.74,
-     "last": 112.07,
-     "ret_pct": -2.33,
-     "days": 12,
-     "sub": "150일선 $99.68"
+     "last": 113.46,
+     "ret_pct": -1.12,
+     "days": 13,
+     "sub": "150일선 $99.80"
     },
     {
      "ticker": "TYL",
      "entry_date": "2026-11-05",
      "entry": 430.37,
-     "last": 417.73,
-     "ret_pct": -2.94,
-     "days": 19,
-     "sub": "150일선 $339.92"
+     "last": 418.2,
+     "ret_pct": -2.83,
+     "days": 20,
+     "sub": "150일선 $340.45"
     },
     {
      "ticker": "KDP",
      "entry_date": "2026-11-02",
      "entry": 36.82,
-     "last": 35.22,
-     "ret_pct": -4.35,
-     "days": 22,
-     "sub": "150일선 $31.73"
+     "last": 34.99,
+     "ret_pct": -4.97,
+     "days": 23,
+     "sub": "150일선 $31.77"
     },
     {
      "ticker": "REGN",
      "entry_date": "2026-11-02",
      "entry": 961.26,
-     "last": 1007.68,
-     "ret_pct": 4.83,
-     "days": 22,
-     "sub": "150일선 $756.89"
+     "last": 1001.37,
+     "ret_pct": 4.17,
+     "days": 23,
+     "sub": "150일선 $758.81"
     },
     {
      "ticker": "GILD",
      "entry_date": "2026-10-30",
      "entry": 170.68,
-     "last": 175.21,
-     "ret_pct": 2.65,
-     "days": 23,
-     "sub": "150일선 $143.09"
+     "last": 171.8,
+     "ret_pct": 0.66,
+     "days": 24,
+     "sub": "150일선 $143.37"
     },
     {
      "ticker": "VEEV",
      "entry_date": "2026-10-15",
      "entry": 313.03,
-     "last": 271.64,
-     "ret_pct": -13.22,
-     "days": 34,
-     "sub": "150일선 $233.28"
+     "last": 267.31,
+     "ret_pct": -14.61,
+     "days": 35,
+     "sub": "150일선 $234.03"
     },
     {
      "ticker": "MRNA",
      "entry_date": "2026-07-02",
      "entry": 79.76,
-     "last": 254.97,
-     "ret_pct": 219.67,
-     "days": 109,
-     "sub": "150일선 $125.50"
+     "last": 245.96,
+     "ret_pct": 208.38,
+     "days": 110,
+     "sub": "150일선 $126.82"
     }
    ],
    "closed": [
@@ -897,284 +897,284 @@
    "today_buys": [],
    "watch": [
     {
-     "ticker": "OMC",
-     "last": 92.29,
-     "pivot": 92.29,
-     "gap_pct": 0.01,
-     "vol_ratio": 0.1
-    },
-    {
-     "ticker": "WAT",
-     "last": 482.95,
-     "pivot": 483.33,
-     "gap_pct": 0.08,
-     "vol_ratio": 0.4
-    },
-    {
-     "ticker": "LH",
-     "last": 378.38,
-     "pivot": 378.88,
-     "gap_pct": 0.13,
-     "vol_ratio": 0.3
-    },
-    {
-     "ticker": "EXPD",
-     "last": 206.81,
-     "pivot": 207.08,
-     "gap_pct": 0.13,
-     "vol_ratio": 0.1
-    },
-    {
-     "ticker": "CSX",
-     "last": 52.66,
-     "pivot": 52.76,
-     "gap_pct": 0.18,
-     "vol_ratio": 0.2
-    },
-    {
-     "ticker": "DGX",
-     "last": 268.86,
-     "pivot": 268.37,
-     "gap_pct": -0.18,
-     "vol_ratio": 0.2
-    },
-    {
-     "ticker": "MSI",
-     "last": 552.82,
-     "pivot": 551.72,
-     "gap_pct": -0.2,
-     "vol_ratio": 0.2
-    },
-    {
-     "ticker": "TKO",
-     "last": 203.36,
-     "pivot": 203.8,
-     "gap_pct": 0.22,
-     "vol_ratio": 0.2
-    },
-    {
-     "ticker": "CMG",
-     "last": 38.49,
-     "pivot": 38.4,
-     "gap_pct": -0.23,
-     "vol_ratio": 0.1
-    },
-    {
-     "ticker": "GEN",
-     "last": 31.09,
-     "pivot": 31.17,
-     "gap_pct": 0.26,
-     "vol_ratio": 0.2
-    },
-    {
-     "ticker": "PTC",
-     "last": 196.54,
-     "pivot": 197.08,
-     "gap_pct": 0.27,
-     "vol_ratio": 0.1
-    },
-    {
-     "ticker": "CCEP",
-     "last": 118.47,
-     "pivot": 118.8,
-     "gap_pct": 0.27,
-     "vol_ratio": 0.2
-    },
-    {
-     "ticker": "ICE",
-     "last": 180.87,
-     "pivot": 181.38,
-     "gap_pct": 0.28,
-     "vol_ratio": 0.2
-    },
-    {
-     "ticker": "PG",
-     "last": 173.87,
-     "pivot": 174.56,
-     "gap_pct": 0.4,
-     "vol_ratio": 0.3
-    },
-    {
      "ticker": "SO",
-     "last": 95.89,
-     "pivot": 95.5,
-     "gap_pct": -0.41,
-     "vol_ratio": 0.3
-    },
-    {
-     "ticker": "DRI",
-     "last": 243.43,
-     "pivot": 244.53,
-     "gap_pct": 0.45,
-     "vol_ratio": 0.2
-    },
-    {
-     "ticker": "EL",
-     "last": 117.93,
-     "pivot": 117.36,
-     "gap_pct": -0.48,
-     "vol_ratio": 0.4
-    },
-    {
-     "ticker": "LYV",
-     "last": 189.55,
-     "pivot": 190.54,
-     "gap_pct": 0.52,
-     "vol_ratio": 0.3
-    },
-    {
-     "ticker": "XEL",
-     "last": 82.1,
-     "pivot": 82.53,
-     "gap_pct": 0.53,
-     "vol_ratio": 0.3
-    },
-    {
-     "ticker": "AWK",
-     "last": 153.22,
-     "pivot": 154.06,
-     "gap_pct": 0.55,
-     "vol_ratio": 0.2
+     "last": 96.12,
+     "pivot": 96.2,
+     "gap_pct": 0.08,
+     "vol_ratio": 0.5
     },
     {
      "ticker": "NDSN",
-     "last": 336.27,
+     "last": 338.59,
      "pivot": 338.18,
-     "gap_pct": 0.57,
-     "vol_ratio": 0.2
+     "gap_pct": -0.12,
+     "vol_ratio": 0.8
     },
     {
-     "ticker": "CME",
-     "last": 323.24,
-     "pivot": 321.39,
-     "gap_pct": -0.57,
-     "vol_ratio": 0.2
+     "ticker": "APD",
+     "last": 323.55,
+     "pivot": 324.0,
+     "gap_pct": 0.14,
+     "vol_ratio": 0.6
     },
     {
-     "ticker": "TSLA",
-     "last": 423.09,
-     "pivot": 425.66,
-     "gap_pct": 0.61,
-     "vol_ratio": 0.3
+     "ticker": "XEL",
+     "last": 82.41,
+     "pivot": 82.53,
+     "gap_pct": 0.15,
+     "vol_ratio": 0.9
     },
     {
-     "ticker": "EVRG",
-     "last": 88.42,
-     "pivot": 88.95,
-     "gap_pct": 0.61,
-     "vol_ratio": 0.2
-    },
-    {
-     "ticker": "TTWO",
-     "last": 241.51,
-     "pivot": 243.1,
-     "gap_pct": 0.66,
-     "vol_ratio": 0.4
-    },
-    {
-     "ticker": "IEX",
-     "last": 240.09,
-     "pivot": 241.75,
-     "gap_pct": 0.69,
-     "vol_ratio": 0.2
-    },
-    {
-     "ticker": "AMGN",
-     "last": 484.76,
-     "pivot": 481.21,
-     "gap_pct": -0.73,
-     "vol_ratio": 0.3
-    },
-    {
-     "ticker": "PYPL",
-     "last": 60.38,
-     "pivot": 60.87,
-     "gap_pct": 0.81,
-     "vol_ratio": 0.3
+     "ticker": "CLX",
+     "last": 111.99,
+     "pivot": 112.22,
+     "gap_pct": 0.21,
+     "vol_ratio": 0.6
     },
     {
      "ticker": "WEC",
-     "last": 118.68,
+     "last": 119.35,
      "pivot": 119.64,
-     "gap_pct": 0.81,
-     "vol_ratio": 0.1
+     "gap_pct": 0.24,
+     "vol_ratio": 0.5
     },
     {
-     "ticker": "IR",
-     "last": 88.6,
-     "pivot": 87.84,
-     "gap_pct": -0.85,
-     "vol_ratio": 0.2
+     "ticker": "PTC",
+     "last": 196.6,
+     "pivot": 197.08,
+     "gap_pct": 0.24,
+     "vol_ratio": 0.4
     },
     {
-     "ticker": "UPS",
-     "last": 117.22,
-     "pivot": 116.21,
-     "gap_pct": -0.86,
-     "vol_ratio": 0.3
-    },
-    {
-     "ticker": "SBUX",
-     "last": 111.85,
-     "pivot": 110.85,
-     "gap_pct": -0.9,
-     "vol_ratio": 0.3
-    },
-    {
-     "ticker": "DUK",
-     "last": 131.67,
-     "pivot": 132.87,
-     "gap_pct": 0.91,
-     "vol_ratio": 0.2
-    },
-    {
-     "ticker": "VZ",
-     "last": 47.58,
-     "pivot": 48.02,
-     "gap_pct": 0.91,
-     "vol_ratio": 0.2
-    },
-    {
-     "ticker": "MAS",
-     "last": 86.92,
-     "pivot": 87.75,
-     "gap_pct": 0.96,
-     "vol_ratio": 0.2
+     "ticker": "WAT",
+     "last": 484.28,
+     "pivot": 485.52,
+     "gap_pct": 0.26,
+     "vol_ratio": 0.8
     },
     {
      "ticker": "RTX",
-     "last": 202.89,
+     "last": 205.42,
      "pivot": 204.84,
-     "gap_pct": 0.96,
-     "vol_ratio": 0.2
+     "gap_pct": -0.28,
+     "vol_ratio": 0.5
     },
     {
-     "ticker": "AEE",
-     "last": 114.76,
-     "pivot": 115.93,
-     "gap_pct": 1.02,
-     "vol_ratio": 0.3
+     "ticker": "WELL",
+     "last": 250.51,
+     "pivot": 251.26,
+     "gap_pct": 0.3,
+     "vol_ratio": 0.6
     },
     {
-     "ticker": "NDAQ",
-     "last": 112.97,
-     "pivot": 111.79,
-     "gap_pct": -1.04,
-     "vol_ratio": 0.2
+     "ticker": "PG",
+     "last": 175.14,
+     "pivot": 174.56,
+     "gap_pct": -0.33,
+     "vol_ratio": 0.8
+    },
+    {
+     "ticker": "EXPD",
+     "last": 208.02,
+     "pivot": 208.79,
+     "gap_pct": 0.37,
+     "vol_ratio": 0.7
+    },
+    {
+     "ticker": "CDW",
+     "last": 181.21,
+     "pivot": 180.43,
+     "gap_pct": -0.43,
+     "vol_ratio": 1.0
+    },
+    {
+     "ticker": "TGT",
+     "last": 175.92,
+     "pivot": 176.73,
+     "gap_pct": 0.46,
+     "vol_ratio": 0.6
     },
     {
      "ticker": "COST",
-     "last": 1089.51,
+     "last": 1095.26,
      "pivot": 1101.3,
-     "gap_pct": 1.08,
-     "vol_ratio": 0.2
+     "gap_pct": 0.55,
+     "vol_ratio": 0.8
     },
     {
-     "ticker": "ADP",
-     "last": 316.3,
-     "pivot": 319.92,
-     "gap_pct": 1.14,
-     "vol_ratio": 0.2
+     "ticker": "CMG",
+     "last": 38.62,
+     "pivot": 38.84,
+     "gap_pct": 0.57,
+     "vol_ratio": 0.4
+    },
+    {
+     "ticker": "CSX",
+     "last": 52.68,
+     "pivot": 52.98,
+     "gap_pct": 0.57,
+     "vol_ratio": 0.7
+    },
+    {
+     "ticker": "YUM",
+     "last": 166.9,
+     "pivot": 167.92,
+     "gap_pct": 0.61,
+     "vol_ratio": 0.4
+    },
+    {
+     "ticker": "DRI",
+     "last": 243.95,
+     "pivot": 245.48,
+     "gap_pct": 0.63,
+     "vol_ratio": 0.6
+    },
+    {
+     "ticker": "UPS",
+     "last": 119.1,
+     "pivot": 118.33,
+     "gap_pct": -0.65,
+     "vol_ratio": 0.7
+    },
+    {
+     "ticker": "TSLA",
+     "last": 424.76,
+     "pivot": 427.86,
+     "gap_pct": 0.73,
+     "vol_ratio": 0.6
+    },
+    {
+     "ticker": "EVRG",
+     "last": 88.26,
+     "pivot": 88.95,
+     "gap_pct": 0.78,
+     "vol_ratio": 0.7
+    },
+    {
+     "ticker": "AWK",
+     "last": 155.28,
+     "pivot": 154.06,
+     "gap_pct": -0.79,
+     "vol_ratio": 0.6
+    },
+    {
+     "ticker": "MSI",
+     "last": 565.41,
+     "pivot": 560.9,
+     "gap_pct": -0.8,
+     "vol_ratio": 0.6
+    },
+    {
+     "ticker": "MAS",
+     "last": 87.03,
+     "pivot": 87.75,
+     "gap_pct": 0.82,
+     "vol_ratio": 0.6
+    },
+    {
+     "ticker": "TKO",
+     "last": 203.85,
+     "pivot": 205.67,
+     "gap_pct": 0.89,
+     "vol_ratio": 0.8
+    },
+    {
+     "ticker": "DD",
+     "last": 160.33,
+     "pivot": 158.87,
+     "gap_pct": -0.91,
+     "vol_ratio": 0.6
+    },
+    {
+     "ticker": "GEN",
+     "last": 31.32,
+     "pivot": 31.61,
+     "gap_pct": 0.93,
+     "vol_ratio": 0.8
+    },
+    {
+     "ticker": "IR",
+     "last": 88.51,
+     "pivot": 89.36,
+     "gap_pct": 0.96,
+     "vol_ratio": 0.8
+    },
+    {
+     "ticker": "LUV",
+     "last": 47.12,
+     "pivot": 47.59,
+     "gap_pct": 1.0,
+     "vol_ratio": 0.5
+    },
+    {
+     "ticker": "VLTO",
+     "last": 119.78,
+     "pivot": 121.04,
+     "gap_pct": 1.05,
+     "vol_ratio": 0.4
+    },
+    {
+     "ticker": "LIN",
+     "last": 528.14,
+     "pivot": 533.94,
+     "gap_pct": 1.1,
+     "vol_ratio": 0.7
+    },
+    {
+     "ticker": "OMC",
+     "last": 92.27,
+     "pivot": 93.29,
+     "gap_pct": 1.11,
+     "vol_ratio": 0.3
+    },
+    {
+     "ticker": "EMR",
+     "last": 169.48,
+     "pivot": 171.39,
+     "gap_pct": 1.13,
+     "vol_ratio": 0.5
+    },
+    {
+     "ticker": "DUK",
+     "last": 131.36,
+     "pivot": 132.87,
+     "gap_pct": 1.15,
+     "vol_ratio": 0.7
+    },
+    {
+     "ticker": "GE",
+     "last": 339.46,
+     "pivot": 343.59,
+     "gap_pct": 1.22,
+     "vol_ratio": 0.8
+    },
+    {
+     "ticker": "OKTA",
+     "last": 232.17,
+     "pivot": 235.0,
+     "gap_pct": 1.22,
+     "vol_ratio": 1.4
+    },
+    {
+     "ticker": "ARES",
+     "last": 140.13,
+     "pivot": 141.91,
+     "gap_pct": 1.27,
+     "vol_ratio": 0.4
+    },
+    {
+     "ticker": "VZ",
+     "last": 47.42,
+     "pivot": 48.02,
+     "gap_pct": 1.27,
+     "vol_ratio": 0.4
+    },
+    {
+     "ticker": "FTV",
+     "last": 68.0,
+     "pivot": 68.87,
+     "gap_pct": 1.28,
+     "vol_ratio": 0.6
     }
    ]
   },
@@ -1184,7 +1184,7 @@
    "mode": "rank",
    "summary": {
     "open_count": 10,
-    "avg_ret": -2.71,
+    "avg_ret": 0.28,
     "closed_count": 37,
     "win_rate": 18.9,
     "realized": -490.9
@@ -1194,10 +1194,10 @@
      "ticker": "MU",
      "entry_date": "2026-12-02",
      "entry": 728.49,
-     "last": 728.49,
-     "ret_pct": 0.0,
-     "days": 0,
-     "sub": "현재 1위 · 12개월 모멘텀 +247%",
+     "last": 761.1,
+     "ret_pct": 4.48,
+     "days": 1,
+     "sub": "현재 1위 · 12개월 모멘텀 +257%",
      "rank": 1,
      "drop": false
     },
@@ -1205,10 +1205,10 @@
      "ticker": "DELL",
      "entry_date": "2026-12-02",
      "entry": 351.09,
-     "last": 351.09,
-     "ret_pct": 0.0,
-     "days": 0,
-     "sub": "현재 2위 · 12개월 모멘텀 +200%",
+     "last": 376.09,
+     "ret_pct": 7.12,
+     "days": 1,
+     "sub": "현재 2위 · 12개월 모멘텀 +204%",
      "rank": 2,
      "drop": false
     },
@@ -1216,10 +1216,10 @@
      "ticker": "HPE",
      "entry_date": "2026-12-02",
      "entry": 45.73,
-     "last": 45.73,
-     "ret_pct": -0.0,
-     "days": 0,
-     "sub": "현재 3위 · 12개월 모멘텀 +138%",
+     "last": 48.02,
+     "ret_pct": 5.01,
+     "days": 1,
+     "sub": "현재 3위 · 12개월 모멘텀 +147%",
      "rank": 3,
      "drop": false
     },
@@ -1227,78 +1227,78 @@
      "ticker": "OKTA",
      "entry_date": "2026-12-02",
      "entry": 212.68,
-     "last": 212.68,
-     "ret_pct": 0.0,
-     "days": 0,
-     "sub": "현재 4위 · 12개월 모멘텀 +129%",
+     "last": 232.17,
+     "ret_pct": 9.16,
+     "days": 1,
+     "sub": "현재 4위 · 12개월 모멘텀 +132%",
      "rank": 4,
-     "drop": false
-    },
-    {
-     "ticker": "MPC",
-     "entry_date": "2026-11-02",
-     "entry": 430.39,
-     "last": 380.07,
-     "ret_pct": -11.69,
-     "days": 22,
-     "sub": "현재 5위 · 12개월 모멘텀 +122%",
-     "rank": 5,
      "drop": false
     },
     {
      "ticker": "STX",
      "entry_date": "2026-12-02",
      "entry": 590.59,
-     "last": 590.59,
-     "ret_pct": 0.0,
-     "days": 0,
-     "sub": "현재 6위 · 12개월 모멘텀 +121%",
-     "rank": 6,
-     "drop": false
-    },
-    {
-     "ticker": "VLO",
-     "entry_date": "2026-11-02",
-     "entry": 381.46,
-     "last": 353.11,
-     "ret_pct": -7.43,
-     "days": 22,
-     "sub": "현재 7위 · 12개월 모멘텀 +114%",
-     "rank": 7,
+     "last": 581.69,
+     "ret_pct": -1.51,
+     "days": 1,
+     "sub": "현재 5위 · 12개월 모멘텀 +129%",
+     "rank": 5,
      "drop": false
     },
     {
      "ticker": "AMD",
      "entry_date": "2026-12-02",
      "entry": 457.74,
-     "last": 457.74,
-     "ret_pct": 0.0,
-     "days": 0,
-     "sub": "현재 8위 · 12개월 모멘텀 +112%",
+     "last": 490.43,
+     "ret_pct": 7.14,
+     "days": 1,
+     "sub": "현재 6위 · 12개월 모멘텀 +125%",
+     "rank": 6,
+     "drop": false
+    },
+    {
+     "ticker": "MPC",
+     "entry_date": "2026-11-02",
+     "entry": 430.39,
+     "last": 375.54,
+     "ret_pct": -12.74,
+     "days": 23,
+     "sub": "현재 8위 · 12개월 모멘텀 +124%",
      "rank": 8,
+     "drop": false
+    },
+    {
+     "ticker": "VLO",
+     "entry_date": "2026-11-02",
+     "entry": 381.46,
+     "last": 356.87,
+     "ret_pct": -6.45,
+     "days": 23,
+     "sub": "현재 9위 · 12개월 모멘텀 +120%",
+     "rank": 9,
      "drop": false
     },
     {
      "ticker": "WDC",
      "entry_date": "2026-12-02",
      "entry": 332.36,
-     "last": 332.36,
-     "ret_pct": 0.0,
-     "days": 0,
-     "sub": "현재 9위 · 12개월 모멘텀 +107%",
-     "rank": 9,
+     "last": 329.78,
+     "ret_pct": -0.78,
+     "days": 1,
+     "sub": "현재 10위 · 12개월 모멘텀 +118%",
+     "rank": 10,
      "drop": false
     },
     {
      "ticker": "PSX",
      "entry_date": "2026-11-02",
      "entry": 275.04,
-     "last": 253.17,
-     "ret_pct": -7.95,
-     "days": 22,
-     "sub": "현재 10위 · 12개월 모멘텀 +101%",
-     "rank": 10,
-     "drop": false
+     "last": 251.26,
+     "ret_pct": -8.65,
+     "days": 23,
+     "sub": "현재 12위 · 12개월 모멘텀 +102%",
+     "rank": 12,
+     "drop": true
     }
    ],
    "closed": [
@@ -1562,224 +1562,216 @@
      "reason": "모멘텀 이탈"
     }
    ],
-   "today_buys": [
-    "MU",
-    "DELL",
-    "HPE",
-    "OKTA",
-    "STX",
-    "AMD",
-    "WDC"
-   ],
+   "today_buys": [],
    "watch": [
     {
      "ticker": "MU",
-     "last": 728.49,
+     "last": 761.1,
      "rank": 1,
-     "mom_pct": 247.1,
+     "mom_pct": 257.5,
      "held": true
     },
     {
      "ticker": "DELL",
-     "last": 351.09,
+     "last": 376.09,
      "rank": 2,
-     "mom_pct": 200.5,
+     "mom_pct": 203.6,
      "held": true
     },
     {
      "ticker": "HPE",
-     "last": 45.73,
+     "last": 48.02,
      "rank": 3,
-     "mom_pct": 137.5,
+     "mom_pct": 146.6,
      "held": true
     },
     {
      "ticker": "OKTA",
-     "last": 212.68,
+     "last": 232.17,
      "rank": 4,
-     "mom_pct": 129.3,
-     "held": true
-    },
-    {
-     "ticker": "MPC",
-     "last": 380.07,
-     "rank": 5,
-     "mom_pct": 122.0,
+     "mom_pct": 131.7,
      "held": true
     },
     {
      "ticker": "STX",
-     "last": 590.59,
-     "rank": 6,
-     "mom_pct": 121.1,
-     "held": true
-    },
-    {
-     "ticker": "VLO",
-     "last": 353.11,
-     "rank": 7,
-     "mom_pct": 114.4,
+     "last": 581.69,
+     "rank": 5,
+     "mom_pct": 128.6,
      "held": true
     },
     {
      "ticker": "AMD",
-     "last": 457.74,
+     "last": 490.43,
+     "rank": 6,
+     "mom_pct": 124.8,
+     "held": true
+    },
+    {
+     "ticker": "LITE",
+     "last": 612.64,
+     "rank": 7,
+     "mom_pct": 124.6,
+     "held": false
+    },
+    {
+     "ticker": "MPC",
+     "last": 375.54,
      "rank": 8,
-     "mom_pct": 112.4,
+     "mom_pct": 124.3,
+     "held": true
+    },
+    {
+     "ticker": "VLO",
+     "last": 356.87,
+     "rank": 9,
+     "mom_pct": 120.3,
      "held": true
     },
     {
      "ticker": "WDC",
-     "last": 332.36,
-     "rank": 9,
-     "mom_pct": 107.4,
-     "held": true
-    },
-    {
-     "ticker": "PSX",
-     "last": 253.17,
+     "last": 329.78,
      "rank": 10,
-     "mom_pct": 100.9,
+     "mom_pct": 117.5,
      "held": true
-    },
-    {
-     "ticker": "APA",
-     "last": 48.36,
-     "rank": 11,
-     "mom_pct": 98.6,
-     "held": false
     },
     {
      "ticker": "BE",
-     "last": 223.79,
-     "rank": 12,
-     "mom_pct": 98.4,
+     "last": 227.32,
+     "rank": 11,
+     "mom_pct": 103.8,
      "held": false
     },
     {
+     "ticker": "PSX",
+     "last": 251.26,
+     "rank": 12,
+     "mom_pct": 101.8,
+     "held": true
+    },
+    {
      "ticker": "CRL",
-     "last": 362.73,
+     "last": 359.75,
      "rank": 13,
-     "mom_pct": 92.3,
+     "mom_pct": 101.3,
+     "held": false
+    },
+    {
+     "ticker": "APA",
+     "last": 45.2,
+     "rank": 14,
+     "mom_pct": 93.1,
      "held": false
     },
     {
      "ticker": "CRWD",
-     "last": 230.34,
-     "rank": 14,
-     "mom_pct": 91.9,
-     "held": false
-    },
-    {
-     "ticker": "MRVL",
-     "last": 150.63,
+     "last": 271.62,
      "rank": 15,
-     "mom_pct": 88.5,
-     "held": false
-    },
-    {
-     "ticker": "PANW",
-     "last": 398.02,
-     "rank": 16,
-     "mom_pct": 87.4,
-     "held": false
-    },
-    {
-     "ticker": "TXN",
-     "last": 286.87,
-     "rank": 17,
-     "mom_pct": 83.5,
-     "held": false
-    },
-    {
-     "ticker": "VTRS",
-     "last": 20.05,
-     "rank": 18,
-     "mom_pct": 78.6,
-     "held": false
-    },
-    {
-     "ticker": "TGT",
-     "last": 172.53,
-     "rank": 19,
-     "mom_pct": 78.1,
+     "mom_pct": 89.5,
      "held": false
     },
     {
      "ticker": "ILMN",
-     "last": 217.15,
+     "last": 217.69,
+     "rank": 16,
+     "mom_pct": 86.8,
+     "held": false
+    },
+    {
+     "ticker": "MRVL",
+     "last": 161.45,
+     "rank": 17,
+     "mom_pct": 85.4,
+     "held": false
+    },
+    {
+     "ticker": "PANW",
+     "last": 461.91,
+     "rank": 18,
+     "mom_pct": 84.4,
+     "held": false
+    },
+    {
+     "ticker": "TXN",
+     "last": 294.63,
+     "rank": 19,
+     "mom_pct": 82.2,
+     "held": false
+    },
+    {
+     "ticker": "VTRS",
+     "last": 19.87,
      "rank": 20,
-     "mom_pct": 76.0,
-     "held": false
-    },
-    {
-     "ticker": "CNC",
-     "last": 64.37,
-     "rank": 21,
-     "mom_pct": 75.6,
-     "held": false
-    },
-    {
-     "ticker": "NUE",
-     "last": 257.52,
-     "rank": 22,
-     "mom_pct": 74.8,
-     "held": false
-    },
-    {
-     "ticker": "HUM",
-     "last": 426.88,
-     "rank": 23,
-     "mom_pct": 71.6,
+     "mom_pct": 80.8,
      "held": false
     },
     {
      "ticker": "TRGP",
-     "last": 309.1,
+     "last": 303.11,
+     "rank": 21,
+     "mom_pct": 77.1,
+     "held": false
+    },
+    {
+     "ticker": "TGT",
+     "last": 175.92,
+     "rank": 22,
+     "mom_pct": 75.4,
+     "held": false
+    },
+    {
+     "ticker": "HUM",
+     "last": 431.63,
+     "rank": 23,
+     "mom_pct": 75.0,
+     "held": false
+    },
+    {
+     "ticker": "CNC",
+     "last": 64.91,
      "rank": 24,
-     "mom_pct": 70.0,
+     "mom_pct": 73.9,
+     "held": false
+    },
+    {
+     "ticker": "NUE",
+     "last": 262.88,
+     "rank": 25,
+     "mom_pct": 71.8,
      "held": false
     },
     {
      "ticker": "NTAP",
-     "last": 167.26,
-     "rank": 25,
-     "mom_pct": 67.6,
+     "last": 175.19,
+     "rank": 26,
+     "mom_pct": 67.2,
      "held": false
     },
     {
      "ticker": "COP",
-     "last": 141.95,
-     "rank": 26,
-     "mom_pct": 66.3,
+     "last": 137.51,
+     "rank": 27,
+     "mom_pct": 65.3,
      "held": false
     },
     {
      "ticker": "TWLO",
-     "last": 192.02,
-     "rank": 27,
-     "mom_pct": 62.7,
-     "held": false
-    },
-    {
-     "ticker": "HST",
-     "last": 25.55,
+     "last": 192.22,
      "rank": 28,
-     "mom_pct": 57.3,
+     "mom_pct": 64.7,
      "held": false
     },
     {
-     "ticker": "XOM",
-     "last": 164.22,
+     "ticker": "ALAB",
+     "last": 217.5,
      "rank": 29,
-     "mom_pct": 57.1,
+     "mom_pct": 63.4,
      "held": false
     },
     {
-     "ticker": "ADI",
-     "last": 360.43,
+     "ticker": "RVTY",
+     "last": 155.85,
      "rank": 30,
-     "mom_pct": 56.8,
+     "mom_pct": 59.5,
      "held": false
     }
    ],
@@ -1788,155 +1780,151 @@
   }
  },
  "names": {
-  "ADP": "오토매틱데이터프로세싱 / 인사관리솔루션",
+  "EOG": "EOG리소시스 / 석유·가스",
+  "VEEV": "비바 시스템스 / 소프트웨어(헬스케어)",
   "STX": "시게이트 / 스토리지",
-  "AVGO": "브로드컴 / 반도체",
+  "CF": "CF인더스트리스 / 화학(비료)",
+  "LRCX": "램리서치 / 반도체장비",
+  "CLX": "클로락스 / 생활용품",
+  "CIEN": "시에나 / 통신장비",
+  "FLEX": "플렉스 / 전자제조(EMS)",
+  "INTC": "인텔 / 반도체",
+  "TXN": "텍사스인스트루먼트 / 반도체",
+  "IEX": "아이덱스(IDEX) / 산업재(펌프)",
+  "NEM": "뉴몬트 / 금광",
+  "CRWD": "크라우드스트라이크 / 보안SW",
+  "SWKS": "스카이웍스 / 반도체",
+  "TYL": "타일러 테크놀로지스 / 소프트웨어",
+  "CDNS": "케이던스 / 반도체설계SW",
+  "COP": "코노코필립스 / 석유",
+  "AMD": "AMD / 반도체",
+  "PSX": "필립스66 / 정유",
+  "CFG": "시티즌스파이낸셜 / 은행",
+  "WEC": "WEC 에너지 / 유틸리티(전력)",
+  "KIM": "킴코리얼티 / 상업용리츠",
+  "APD": "에어프로덕츠 / 화학(산업가스)",
+  "DE": "디어 / 농기계",
+  "LITE": "루멘텀 / 광부품",
+  "WAB": "왭텍 / 철도장비",
+  "MTB": "M&T뱅크 / 은행",
+  "PLD": "프로로지스 / 물류리츠",
+  "TKO": "TKO 그룹 / 미디어(스포츠)",
+  "MAS": "마스코 / 건자재",
+  "EMR": "에머슨 / 산업자동화",
+  "DD": "듀폰 / 화학",
+  "MRVL": "마벨 / 반도체",
+  "CMG": "치폴레 / 외식",
+  "OKTA": "Okta / 인프라SW",
+  "WBD": "워너브라더스 디스커버리 / 미디어",
+  "BDX": "벡톤디킨슨 / 의료기기",
+  "VLTO": "베랄토 / 수처리장비",
+  "HPE": "HPE / IT인프라",
+  "HUM": "휴매나 / 건강보험",
+  "FTV": "포티브 / 산업재(계측)",
+  "VLO": "발레로 에너지 / 정유",
+  "AMGN": "암젠 / 바이오",
+  "WDC": "웨스턴디지털 / 스토리지",
+  "TSLA": "테슬라 / 전기차",
+  "INCY": "인사이트 / 바이오",
+  "DXCM": "덱스콤 / 의료기기(혈당)",
+  "GILD": "길리어드 / 바이오",
+  "ARM": "ARM / 반도체설계",
+  "CCEP": "코카콜라유러피언파트너스 / 음료",
+  "WAT": "워터스 / 분석기기",
+  "CDW": "CDW / IT유통",
+  "OMC": "옴니콤 그룹 / 광고",
+  "VZ": "버라이즌 / 통신",
+  "APA": "APA / 석유",
+  "VRT": "버티브 / 데이터센터설비",
+  "NDSN": "노드슨 / 산업재",
+  "DDOG": "데이터독 / 소프트웨어",
+  "COST": "코스트코 / 창고형마트",
+  "AMAT": "어플라이드머트리얼즈 / 반도체장비",
+  "VRSN": "베리사인 / 인터넷인프라",
+  "CHRW": "CH로빈슨 / 물류",
+  "NTAP": "넷앱 / 데이터스토리지",
+  "ANET": "아리스타네트웍스 / 네트워크장비",
+  "PTC": "PTC / 소프트웨어",
+  "CHD": "처치앤드와이트 / 생활용품",
+  "EVRG": "에버지 / 유틸리티(전력)",
+  "HST": "호스트호텔 / 호텔리츠",
+  "DLTR": "달러트리 / 소매(할인)",
+  "MPWR": "모놀리식파워 / 반도체",
+  "PANW": "팔로알토네트웍스 / 보안SW",
+  "MU": "마이크론 / 반도체",
+  "TRGP": "타가 리소시스 / 에너지(미드스트림)",
   "CRL": "찰스리버래버러토리스 / 바이오(임상수탁)",
   "BNY": "뱅크오브뉴욕멜론 / 수탁은행",
-  "LITE": "루멘텀 / 광부품",
-  "DUK": "듀크에너지 / 전력",
-  "WAT": "워터스 / 분석기기",
-  "VRSN": "베리사인 / 인터넷인프라",
-  "DD": "듀폰 / 화학",
-  "DLTR": "달러트리 / 소매(할인)",
-  "HUM": "휴매나 / 건강보험",
-  "WTW": "윌리스 타워스 왓슨 / 보험중개",
-  "DELL": "델 / IT기기",
-  "IEX": "아이덱스(IDEX) / 산업재(펌프)",
-  "HST": "호스트호텔 / 호텔리츠",
-  "ICE": "인터컨티넨탈익스체인지 / 거래소",
-  "CMG": "치폴레 / 외식",
-  "DXCM": "덱스콤 / 의료기기(혈당)",
-  "ARM": "ARM / 반도체설계",
-  "FRT": "페더럴리얼티 / 상업용리츠",
-  "PYPL": "페이팔 / 결제",
-  "GILD": "길리어드 / 바이오",
-  "AEE": "아메렌 / 유틸리티(전력)",
-  "CHD": "처치앤드와이트 / 생활용품",
-  "BDX": "벡톤디킨슨 / 의료기기",
-  "AWK": "아메리칸워터웍스 / 유틸리티(수도)",
-  "COST": "코스트코 / 창고형마트",
-  "INCY": "인사이트 / 바이오",
-  "CIEN": "시에나 / 통신장비",
-  "PTC": "PTC / 소프트웨어",
-  "DGX": "퀘스트다이어그노스틱스 / 진단검사",
-  "APD": "에어프로덕츠 / 화학(산업가스)",
-  "LH": "랩코프 / 진단검사",
-  "COHR": "코히런트 / 광부품",
-  "ALLE": "알레지온 / 산업재",
-  "CAT": "캐터필러 / 건설기계",
-  "VTRS": "비아트리스 / 제약",
-  "EXPD": "익스페디터스 / 물류",
-  "CME": "CME그룹 / 거래소",
-  "ILMN": "Illumina / 진단/연구",
-  "AMD": "AMD / 반도체",
-  "TRV": "트래블러스 / 보험",
-  "LIN": "린데 / 산업가스",
-  "NUE": "뉴코 / 철강",
-  "ALB": "알버말 / 화학",
-  "ADI": "아나로그디바이스 / 반도체",
-  "VZ": "버라이즌 / 통신",
-  "GOOGL": "알파벳(구글) / 인터넷",
-  "NTAP": "넷앱 / 데이터스토리지",
-  "IR": "인거솔랜드 / 산업재(압축기)",
-  "PFG": "프린시펄파이낸셜 / 보험·자산운용",
-  "ALAB": "아스테라랩스 / AI반도체",
-  "NDSN": "노드슨 / 산업재",
-  "CHRW": "CH로빈슨 / 물류",
-  "MTB": "M&T뱅크 / 은행",
-  "TYL": "타일러 테크놀로지스 / 소프트웨어",
-  "CRWD": "크라우드스트라이크 / 보안SW",
-  "EVRG": "에버지 / 유틸리티(전력)",
-  "AMGN": "암젠 / 바이오",
-  "CNC": "센틴 / 헬스케어보험",
-  "CSX": "CSX / 철도",
-  "A": "애질런트 테크놀로지스 / 의료기기",
-  "REGN": "리제네론 / 바이오",
-  "TGT": "타깃 / 대형마트",
-  "MA": "마스터카드 / 결제",
-  "DDOG": "데이터독 / 소프트웨어",
-  "VLTO": "베랄토 / 수처리장비",
-  "MPWR": "모놀리식파워 / 반도체",
-  "EL": "에스티로더 / 화장품",
-  "KDP": "큐릭드페퍼 / 음료",
-  "KLAC": "KLA / 반도체장비",
-  "MAS": "마스코 / 건자재",
-  "EBAY": "이베이 / 이커머스",
-  "MGM": "MGM리조트 / 카지노·호텔",
-  "PG": "P&G / 생활용품",
-  "MSI": "모토로라솔루션스 / 통신장비",
-  "EMR": "에머슨 / 산업자동화",
-  "ASML": "ASML / 반도체장비",
-  "UPS": "UPS / 물류",
-  "KIM": "킴코리얼티 / 상업용리츠",
-  "OKTA": "Okta / 인프라SW",
-  "INTC": "인텔 / 반도체",
-  "CCEP": "코카콜라유러피언파트너스 / 음료",
-  "AMAT": "어플라이드머트리얼즈 / 반도체장비",
-  "DE": "디어 / 농기계",
-  "GEN": "젠디지털 / 소프트웨어(보안)",
-  "TXN": "텍사스인스트루먼트 / 반도체",
-  "PSX": "필립스66 / 정유",
-  "ANET": "아리스타네트웍스 / 네트워크장비",
-  "FLEX": "플렉스 / 전자제조(EMS)",
-  "JBHT": "JB헌트 / 운송·물류",
-  "TSLA": "테슬라 / 전기차",
-  "TWLO": "Twilio / 인프라SW",
-  "CDNS": "케이던스 / 반도체설계SW",
-  "MRVL": "마벨 / 반도체",
-  "MRNA": "모더나 / 바이오",
-  "CF": "CF인더스트리스 / 화학(비료)",
-  "FTV": "포티브 / 산업재(계측)",
-  "UNP": "유니온퍼시픽 / 철도",
-  "LYV": "라이브네이션 / 엔터테인먼트",
-  "VLO": "발레로 에너지 / 정유",
-  "CASY": "케이시스 / 편의점·소매",
-  "SPG": "사이먼프로퍼티 / 쇼핑몰리츠",
-  "CDW": "CDW / IT유통",
-  "WEC": "WEC 에너지 / 유틸리티(전력)",
-  "GRMN": "가민 / 전자기기",
-  "APA": "APA / 석유",
-  "CFG": "시티즌스파이낸셜 / 은행",
-  "SW": "스머핏 웨스트록 / 포장재",
-  "XOM": "엑슨모빌 / 석유",
-  "WAB": "왭텍 / 철도장비",
-  "PANW": "팔로알토네트웍스 / 보안SW",
-  "XEL": "엑셀 에너지 / 유틸리티(전력)",
-  "IP": "인터내셔널페이퍼 / 제지",
-  "NEM": "뉴몬트 / 금광",
-  "HPE": "HPE / IT인프라",
-  "DIS": "디즈니 / 미디어",
-  "TKO": "TKO 그룹 / 미디어(스포츠)",
-  "VEEV": "비바 시스템스 / 소프트웨어(헬스케어)",
-  "BIIB": "바이오젠 / 바이오",
-  "PLD": "프로로지스 / 물류리츠",
-  "BE": "Bloom Energy / 전기장비",
-  "P": "Everpure / 컴퓨터HW",
-  "LRCX": "램리서치 / 반도체장비",
-  "EOG": "EOG리소시스 / 석유·가스",
-  "SBUX": "스타벅스 / 외식",
-  "COP": "코노코필립스 / 석유",
-  "CB": "처브 / 보험",
-  "RTX": "RTX(레이시온) / 방산",
-  "SO": "서던컴퍼니 / 전력",
-  "TRGP": "타가 리소시스 / 에너지(미드스트림)",
-  "V": "비자 / 결제",
-  "WBD": "워너브라더스 디스커버리 / 미디어",
-  "NBIS": "네비우스 / AI클라우드",
-  "CBOE": "시카고옵션거래소 / 거래소",
-  "MSCI": "MSCI / 금융지수",
-  "WDC": "웨스턴디지털 / 스토리지",
-  "VRT": "버티브 / 데이터센터설비",
   "TER": "테러다인 / 반도체장비",
-  "TTWO": "테이크투 인터랙티브 / 게임",
-  "MAR": "메리어트 / 호텔",
-  "MU": "마이크론 / 반도체",
-  "GLW": "코닝 / 소재(유리)",
-  "FIX": "컴포트시스템스 / 공조설비",
-  "NDAQ": "나스닥 / 거래소",
-  "OMC": "옴니콤 그룹 / 광고",
+  "IR": "인거솔랜드 / 산업재(압축기)",
   "DRI": "다든레스토랑 / 외식",
+  "KDP": "큐릭드페퍼 / 음료",
+  "ALLE": "알레지온 / 산업재",
+  "SW": "스머핏 웨스트록 / 포장재",
+  "LH": "랩코프 / 진단검사",
+  "SO": "서던컴퍼니 / 전력",
+  "DELL": "델 / IT기기",
+  "DGX": "퀘스트다이어그노스틱스 / 진단검사",
+  "KLAC": "KLA / 반도체장비",
   "MPC": "마라톤페트롤리엄 / 정유",
-  "SWKS": "스카이웍스 / 반도체"
+  "CASY": "케이시스 / 편의점·소매",
+  "ADI": "아나로그디바이스 / 반도체",
+  "COHR": "코히런트 / 광부품",
+  "BIIB": "바이오젠 / 바이오",
+  "JBHT": "JB헌트 / 운송·물류",
+  "LIN": "린데 / 산업가스",
+  "IP": "인터내셔널페이퍼 / 제지",
+  "GLW": "코닝 / 소재(유리)",
+  "TWLO": "Twilio / 인프라SW",
+  "ILMN": "Illumina / 진단/연구",
+  "NBIS": "네비우스 / AI클라우드",
+  "P": "Everpure / 컴퓨터HW",
+  "CBOE": "시카고옵션거래소 / 거래소",
+  "GEN": "젠디지털 / 소프트웨어(보안)",
+  "RVTY": "레비티 / 생명과학",
+  "YUM": "얌 브랜즈 / 외식",
+  "AWK": "아메리칸워터웍스 / 유틸리티(수도)",
+  "MA": "마스터카드 / 결제",
+  "PFG": "프린시펄파이낸셜 / 보험·자산운용",
+  "TRV": "트래블러스 / 보험",
+  "CNC": "센틴 / 헬스케어보험",
+  "GOOGL": "알파벳(구글) / 인터넷",
+  "RTX": "RTX(레이시온) / 방산",
+  "LYV": "라이브네이션 / 엔터테인먼트",
+  "MRNA": "모더나 / 바이오",
+  "WELL": "웰타워 / 헬스케어리츠",
+  "ASML": "ASML / 반도체장비",
+  "CAT": "캐터필러 / 건설기계",
+  "FIX": "컴포트시스템스 / 공조설비",
+  "LUV": "사우스웨스트항공 / 항공",
+  "REGN": "리제네론 / 바이오",
+  "XEL": "엑셀 에너지 / 유틸리티(전력)",
+  "DIS": "디즈니 / 미디어",
+  "EXR": "엑스트라스페이스 / 리츠(창고)",
+  "GE": "GE에어로스페이스 / 항공엔진",
+  "ALAB": "아스테라랩스 / AI반도체",
+  "ALB": "알버말 / 화학",
+  "DUK": "듀크에너지 / 전력",
+  "MAR": "메리어트 / 호텔",
+  "NUE": "뉴코 / 철강",
+  "VTRS": "비아트리스 / 제약",
+  "FRT": "페더럴리얼티 / 상업용리츠",
+  "PG": "P&G / 생활용품",
+  "EXPD": "익스페디터스 / 물류",
+  "ARES": "아레스매니지먼트 / 자산운용",
+  "NDAQ": "나스닥 / 거래소",
+  "MGM": "MGM리조트 / 카지노·호텔",
+  "EBAY": "이베이 / 이커머스",
+  "WTW": "윌리스 타워스 왓슨 / 보험중개",
+  "BBY": "베스트바이 / 소매",
+  "AVGO": "브로드컴 / 반도체",
+  "A": "애질런트 테크놀로지스 / 의료기기",
+  "AJG": "아서J갤러거 / 보험중개",
+  "MSI": "모토로라솔루션스 / 통신장비",
+  "TGT": "타깃 / 대형마트",
+  "ADP": "오토매틱데이터프로세싱 / 인사관리솔루션",
+  "CSX": "CSX / 철도",
+  "BE": "Bloom Energy / 전기장비",
+  "UPS": "UPS / 물류"
  }
 }
